@@ -4,7 +4,13 @@
 
 Voici les différentes pages que vous retrouverez sur ce wiki:
 
-[[caca]]
+== [[caca]] ==
+
+'''Vous y retrouverez les informations suivantes: '''
+*'''la pyramide de Helms'''
+*'''développement des différents étages constituant la pyramide'''
+
+== [[Objectif]] ==
 
 
 

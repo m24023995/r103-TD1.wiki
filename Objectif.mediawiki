@@ -1,0 +1,9 @@
+= Objectif =
+
+====Notre projet est dédié à la ''remise en forme'' ou au ''maintien d'une bonne forme physique'' en se basant sur le schéma pyramidale d'Eric Helms, un athlète de haut niveau présentant un modèle des ''différents paramètres à prendre en compte'' lors de l'alimentation ainsi que leurs priorités.====
+
+[image_pyramide]
+
+Dans la première page, vous verrez les 
+
+

@@ -4,13 +4,20 @@
 
 Voici les différentes pages que vous retrouverez sur ce wiki:
 
-== [[caca]] ==
+== [[Pyramide de Helms]] ==
 
-'''Vous y retrouverez les informations suivantes: '''
+'''Vous verrez dans cette page, entre autres:'''
 *'''la pyramide de Helms'''
 *'''développement des différents étages constituant la pyramide'''
 
-== [[Objectif]] ==
+== [[Définitions]] ==
+'''Vous retrouverez dans cette page:'''
+*'''définitions des termes colorés dans la partie [[Pyramide de Helms]]'''
+*'''définitions triées par ordre alphabétique'''
+
+== [[Sources]] ==
+'''Cette partie est dédiée aux sources utilisées dans nos pages:'''
+*'''les sources sont triées dans l'ordre de la page concernant la [[Pyramide de Helms]]
 
 
 

@@ -4,6 +4,12 @@
 
 Voici les différentes pages que vous retrouverez sur ce wiki:
 
+== [[Eric Helms]] ==
+'''Une brève présentation d'Eric Helms concernant:'''
+*'''qui est-il ?'''
+*'''son activité'''
+*'''son palmarès'''
+
 == [[Pyramide de Helms]] ==
 
 '''Vous verrez dans cette page, entre autres:'''

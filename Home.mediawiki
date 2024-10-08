@@ -1,3 +1,19 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 [[File:pyramide.webp]]
 
 
@@ -37,4 +53,4 @@ Pour rester en bonne santé, notre alimentation sera donc notre principale sourc
 
 *Les macronutriments sont les éléments majoritaires de l’alimentation. Ils apportent, entre autres, de l’énergie à l’organisme sous forme de calories. Ce sont '''les protéines''', '''lipides''' et '''glucides'''.
 
-*Les protéines
+====Les protéines====

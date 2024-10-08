@@ -1,0 +1,3 @@
+= Bienvenue sur la page d'accueil =
+
+Notre site est dédié à la '''remise en forme''' ou encore au maintien d'une 

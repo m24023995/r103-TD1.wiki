@@ -10,7 +10,7 @@ Il est le niveau d’énergie minimal dont nous avons besoin pour nous maintenir
 
 Plus on se dépense grâce notamment au sport, plus notre besoin en énergie augmente. Chacun de ces mouvements est permis grâce à un apport en énergie. La différence de dépense énergétique entre les hommes et les femmes est souvent due à une grosse différence d’activité physique. En moyenne, les hommes ont une activité physique (travail + sport) plus importante que les femmes. Mais également qu’à activité physique égale, le métabolisme féminin dépensera significativement moins de calories que celui des hommes. 
 
-    https://www.maju-nutrition.com/blogs/bolg/balance-energetique?srsltid=AfmBOopHdR0IR61IET8iV3ehJyEeGwB6BAcf06hkIPjzZlc3DgWhfSuv
+[[https://www.maju-nutrition.com/blogs/bolg/balance-energetique?srsltid=AfmBOopHdR0IR61IET8iV3ehJyEeGwB6BAcf06hkIPjzZlc3DgWhfSuv]]
 
 =2- MACRONUTRIEMENT=
 
@@ -70,7 +70,7 @@ Un apport excessif en ce nutriment peut augmenter le risque de surpoids et d’o
 
 Une surconsommation de ce nutriment conduit à une prise de poids voire à une obésité si on dépasse nos besoins journaliers en énergie, et peut engendrer des caries dentaires. Les réactions impliquant l’insuline engendre une surconsommation de glucides et conduit à une augmentation des réactions inflammatoires dans le corps et du risque cardiovasculaire.
 
-    https://www.doctissimo.fr/nutrition/nutriments/tout-savoir-sur-les-macronutriments/a0c426_ar.html
+[[https://www.doctissimo.fr/nutrition/nutriments/tout-savoir-sur-les-macronutriments/a0c426_ar.html ]]
 
 
 =3-MICRONUTRIEMENTS=
@@ -101,7 +101,7 @@ Les acides aminés sont des nutriments indispensables à l’organisme. L'assemb
 
 Comme dit précédement les micronutriements sont essentiels au bon fonctionement de notre organisme, et à la conservation de notre santé. Or notre corps n'en produissant que très peu voir pas dutout. Pour assurer un apport suffisant , il suffit de varier son alimentation et de manger équilibré. Mais attention, le mode de préparation des aliments et le mode de cuisson sont importants pour la conservation de certains micronutriements (minéraux). 
 
-https://www.medecine-anti-age.com/micronutrition-complements-alimentaires/micronutriments
+[[https://www.medecine-anti-age.com/micronutrition-complements-alimentaires/micronutriments]]
 
 =4- NUTRIEMENT TIMING=
 

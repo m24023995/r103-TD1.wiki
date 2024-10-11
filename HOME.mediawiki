@@ -6,25 +6,25 @@
 
 = Pages du Wiki =
 
-== [[Eric Helms]] ==
+== Eric Helms ==
 '''Une brève présentation d'Eric Helms concernant:'''
 *'''qui est-il '''
 *'''son activité'''
 *'''son palmarès'''
 
-== [[Pyramide de Helms]] ==
+== Pyramide de Helms ==
 
 '''Vous verrez dans cette page, entre autres:'''
 *'''la pyramide de Helms (grande pyramide ci-dessus)'''
 *'''présentation de chaque partie de la pyramide'''
 *'''développement et explication concernant les différents nutriments'''
 
-== [[Définitions]] ==
+== Définitions ==
 '''Vous retrouverez dans cette page:'''
 *'''définitions des termes colorés dans la partie [[Pyramide de Helms]]'''
 *'''définitions triées par ordre alphabétique'''
 
-== [[Sources]] ==
+== Sources ==
 '''Cette partie est dédiée aux sources utilisées dans nos pages:'''
 *'''les sources sont triées dans l'ordre de la page concernant la [[Pyramide de Helms]]
 

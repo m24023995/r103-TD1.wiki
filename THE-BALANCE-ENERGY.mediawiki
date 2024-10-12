@@ -2,7 +2,7 @@ Voici le texte avec les mots entre crochets remplacés par leurs liens Wikipédi
 
 =1- THE BALANCE ENERGY=
 
-Pour rester en bonne santé, notre alimentation sera donc notre principale source d’énergie. Cette énergie dont notre corps a besoin pour fonctionner dépend de deux facteurs principaux : [https://fr.wikipedia.org/wiki/M%C3%A9tabolisme_de_base |Notre métabolisme de base] et [https://fr.wikipedia.org/wiki/Activit%C3%A9_physique| Notre activité physique].
+Pour rester en bonne santé, notre alimentation sera donc notre principale source d’énergie. Cette énergie dont notre corps a besoin pour fonctionner dépend de deux facteurs principaux : [https://fr.wikipedia.org/wiki/M%C3%A9tabolisme_de_base| Notre métabolisme de base] et [https://fr.wikipedia.org/wiki/Activit%C3%A9_physique| Notre activité physique].
 
 ===1.1- Le métabolisme de base===
 

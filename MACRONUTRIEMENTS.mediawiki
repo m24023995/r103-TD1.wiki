@@ -2,7 +2,7 @@
 
 Tous d'abord, il faut savoir que les macronutriments sont calculés en proportion du poids de la personne concernée, soit un certain nombre de grammes par kilo de poids de corps. Les macronutriments sont les éléments majoritaires de l’alimentation. Ils apportent, entre autres, de l’énergie à [https://fr.wikipedia.org/wiki/Organisme_(biologie)| l’organisme) sous forme de calories. Ce sont [https://fr.wikipedia.org/wiki/Protéine| les protéines], [https://fr.wikipedia.org/wiki/Lipide| lipides) et [https://fr.wikipedia.org/wiki/Glucide| glucides).
 
-===2.1- Les protéines===
+==2.1- Les protéines==
 
 ====2.1.1- À quoi servent les protéines ?====
 
@@ -16,7 +16,7 @@ Selon l'Anses, le besoin idéal d'apport en protéines pour un adulte est de 1 g
 
 Comme tout, un apport excessif en protéines pourrait avoir un impact sur les reins, entraînant une augmentation du risque de [https://fr.wikipedia.org/wiki/Lithiase_urinaire| calculs rénaux] et parfois même une [https://fr.wikipedia.org/wiki/Insuffisance_r%C3%A9nale| insuffisance rénale].
 
-===2.2- Les lipides===
+==2.2- Les lipides==
 
 ====2.2.1- Qu'est-ce que les lipides ?====
 
@@ -34,7 +34,7 @@ Ce nutriment se trouve principalement dans les aliments d'origine animale (viand
 
 Un apport excessif en ce nutriment peut augmenter le risque de [https://fr.wikipedia.org/wiki/Ob%C3%A9sit%C3%A9| surpoids] et d’obésité. Mais il est tout de même important de garder à l'esprit qu'il existe des bons et des mauvais lipides. Il est évident que 1 g de lipide provenant de la viande ne vaut pas 1 g de lipide provenant d’un biscuit industriel.
 
-===2.3- Les glucides===
+==2.3- Les glucides==
 
 ====2.3.1- Les différents groupes de glucides====
 

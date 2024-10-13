@@ -1,4 +1,4 @@
-= '''Bienvenue sur notre Wiki !'''= 
+= '''Bienvenue sur notre Wiki (MEGNOUCHE Riad et CHETIOUI Willem) !'''= 
 
 <img src="https://i0.wp.com/haltere-ego.fr/wp-content/uploads/2019/10/pyramide.jpg?fit=800%2C496&ssl=1"/>
 

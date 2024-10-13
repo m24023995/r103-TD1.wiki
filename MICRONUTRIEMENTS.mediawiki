@@ -1,32 +1,28 @@
 =3-MICRONUTRIEMENTS=
 
-Voici le texte avec les liens Wikipédia en français insérés :
-
----
-
 Les micronutriments ne jouent aucun rôle [https://fr.wikipedia.org/wiki/%C3%89nergie_(physique)| énergétique] mais sont indispensables à l’ensemble des réactions chimiques. Même s’ils ne sont présents qu'en infimes quantités (microgrammes ou milligrammes) et ne constituent qu'environ 2 % de l'alimentation, ils sont absolument indispensables au maintien de la vie. Certains sont essentiels, c'est-à-dire qu'ils ne peuvent être [https://fr.wikipedia.org/wiki/Biosynth%C3%A8se| synthétisés] par l'organisme et doivent donc être apportés par l'alimentation. Une carence de ceux-ci, même légère, occasionne des problèmes de santé, une [https://fr.wikipedia.org/wiki/Carence_nutritionnelle- carence] sévère entraînera la maladie. Ils sont classés en 4 familles.
 
-#### 3.1- Les vitamines
+==3.1- Les vitamines==
 
 Les [https://fr.wikipedia.org/wiki/Vitamine| vitamines] sont des substances nécessaires à notre organisme (pour le renouvellement cellulaire, la lutte contre le vieillissement…). Trois vitamines se comportent comme de puissants [https://fr.wikipedia.org/wiki/Antioxydant| antioxydants] : la vitamine A, E et C. Une carence vitaminique peut entraîner une diminution des fonctions immunitaires et favoriser l'apparition de processus comme le cancer.
 
-#### 3.2- Les minéraux
+==3.2- Les minéraux==
 
 Les [https://fr.wikipedia.org/wiki/Sel_min%C3%A9ral| minéraux] n’apportent pas d’énergie, mais ils sont indispensables à la vie de nos cellules. Notre alimentation doit en apporter chaque jour des quantités suffisantes pour compenser les pertes dans les urines. Or, le [https://fr.wikipedia.org/wiki/Raffinage| raffinage] que subissent certains aliments (sucre, farine, céréales…) les appauvrit en sels minéraux. Ces aliments raffinés sont dépourvus de valeur nutritive et mal digérés, provoquant déminéralisation et dévitalisation. La cuisson à la vapeur ou à l'étouffée n'altère pas les minéraux contrairement aux autres modes de cuisson à fortes températures qui les détruisent. Les sels minéraux sont nécessaires à tous les organes, notamment le cerveau. Leur rôle est donc vital.
 
-#### 3.3- Les Oligo-éléments
+==3.3- Les Oligo-éléments==
 
 Tout comme les vitamines et les minéraux, les [https://fr.wikipedia.org/wiki/Oligo-%C3%A9l%C3%A9ment| oligo-éléments] n’apportent pas d’énergie, mais ils sont indispensables à la vie de nos cellules. Ces oligo-éléments interviennent dans l'activité des et des hormones [https://fr.wikipedia.org/wiki/Enzyme| enzymes]. Les oligo-éléments ne peuvent pas être synthétisés par l'organisme, qui doit les puiser dans l'alimentation très régulièrement, car les stocks sont limités.
 
-#### 3.4- Les acides gras essentiels
+==3.4- Les acides gras essentiels==
 
 Les [https://fr.wikipedia.org/wiki/Acide_gras_essentiel| acides gras essentiels] sont les acides gras (graisses) que l’organisme n’est pas capable de fabriquer. Ils jouent un rôle primordial dans le bon fonctionnement des cellules, ont un rôle sur l'inflammation, l'immunité et la coagulation du sang. Des chercheurs ont pu démontrer les relations qui peuvent exister entre maladies [https://fr.wikipedia.org/wiki/Maladie_cardio-vasculaire| cardiovasculaires] et alimentation, et ont constaté que les habitants de l’archipel d’Okinawa détiennent le record du monde de longévité. Cela est dû à une consommation importante de poissons riches en oméga-3 (acides gras essentiels).
 
-#### 3.5- Les acides aminés
+==3.5- Les acides aminés==
 
 Les [https://fr.wikipedia.org/wiki/Acide_amin%C3%A9| acides aminés] sont des nutriments indispensables à l’organisme. L'assemblage de plusieurs acides aminés forme les protéines qui sont les agents de structure irremplaçables de tout notre organisme : nos muscles, nos chromosomes, les anticorps, nos hormones... sont faits de protéines. Les besoins journaliers sont importants car certaines molécules se renouvellent très souvent dans notre organisme (cellules du sang, du tube digestif...). Dans le cadre de la prévention du vieillissement, les acides aminés participent à la production de molécules antioxydantes qui vont régénérer tous les autres antioxydants.
 
-#### 3.6- Points essentiels
+==3.6- Points essentiels==
 
 Comme dit précédemment, les micronutriments sont essentiels au bon fonctionnement de notre organisme et à la conservation de notre santé. Or, notre corps n'en produisant que très peu, voire pas du tout. Pour assurer un apport suffisant, il suffit de varier son alimentation et de manger équilibré. Mais attention, le mode de préparation des aliments et le mode de cuisson sont importants pour la conservation de certains micronutriments (minéraux). 
 
